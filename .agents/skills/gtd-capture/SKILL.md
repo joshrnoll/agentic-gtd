@@ -1,7 +1,6 @@
 ---
 name: gtd-capture
 description: Capture and file items in the Notion GTD workspace. Search before adding, update a match instead of duplicating it, and process one inbox item at a time.
-disable-model-invocation: true
 ---
 
 # GTD capture

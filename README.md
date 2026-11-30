@@ -32,7 +32,7 @@ For Cursor, import this repository as a team marketplace, or copy it into `~/.cu
 3. File it: `/gtd-capture process the inbox`.
 4. Once a week, run `/gtd-weekly-review`.
 
-The skills run only when you name them. They never start on their own.
+`gtd-capture` and `gtd-weekly-review` also start on their own when you ask the agent to capture something or do a weekly review. `gtd-setup` runs only when you name it.
 
 ## Docs
 

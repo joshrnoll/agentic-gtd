@@ -1,7 +1,6 @@
 ---
 name: gtd-weekly-review
 description: Walk a weekly review of the Notion GTD workspace, from an empty inbox through next actions, projects, waiting, and someday. Use when the user asks for a weekly review. The checklist stays in this skill.
-disable-model-invocation: true
 ---
 
 # GTD weekly review
