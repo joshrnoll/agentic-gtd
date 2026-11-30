@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Create the workspace in [references/workspace.md](references/workspace.md), or bring an existing one in line with that file. Find every database by its title. Store no page id or data source id in this repository.
 
-[**gtd-capture**](../gtd-capture/SKILL.md) files items. [**gtd-weekly-review**](../gtd-weekly-review/SKILL.md) walks the weekly checklist. Neither one creates the workspace. When the [deslop](https://github.com/joshrnoll/clippystack/blob/main/.agents/skills/deslop/SKILL.md) skill from clippystack is installed, apply it to the reply.
+[**gtd-capture**](../gtd-capture/SKILL.md) files items. [**gtd-weekly-review**](../gtd-weekly-review/SKILL.md) walks the weekly checklist. Neither one creates the workspace.
 
 If Notion is not available, tell the user, stop, and recommend they set up or connect Notion.
 

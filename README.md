@@ -40,8 +40,6 @@ The skills run only when you name them. They never start on their own.
 - [The Notion workspace](docs/workspace.md): the pages, databases, properties, and views that setup creates.
 - [gtd-setup](docs/gtd-setup.md), [gtd-capture](docs/gtd-capture.md), and [gtd-weekly-review](docs/gtd-weekly-review.md): what each skill does and what to say to it.
 
-Replies read best with the `deslop` skill from [clippystack](https://github.com/joshrnoll/clippystack) installed. The GTD skills use it when it is present and work without it.
-
 ## License
 
 [MIT](LICENSE)
