@@ -1,0 +1,4 @@
+interface:
+  display_name: "GTD Setup"
+policy:
+  allow_implicit_invocation: false

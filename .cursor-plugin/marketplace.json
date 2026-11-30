@@ -1,0 +1,15 @@
+{
+  "name": "agentic-gtd",
+  "owner": {
+    "name": "Josh Noll"
+  },
+  "metadata": {
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agentic-gtd",
+      "source": "."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "agentic-gtd",
+  "displayName": "Agentic GTD",
+  "description": "Getting Things Done in Notion, run by your coding agent: set up the workspace, capture and file items, and walk the weekly review.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Josh Noll"
+  },
+  "repository": "https://github.com/joshrnoll/agentic-gtd",
+  "skills": "./.agents/skills/"
+}

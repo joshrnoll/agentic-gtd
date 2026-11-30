@@ -1,0 +1,46 @@
+# gtd-capture
+
+Captures new items into the inbox, and files inbox items one at a time. It needs the workspace from [gtd-setup](gtd-setup.md). When a page or database is missing, it stops and tells you to run setup.
+
+## Capture
+
+Say what's on your mind after the command:
+
+```text
+/gtd-capture book flights for the conference
+```
+
+Before writing anything, the agent searches `Inbox Items`, `Tasks`, `Projects`, and `Reference` for the same title, ignoring case:
+
+- **No match.** It adds a row to `Inbox Items`.
+- **A match in the inbox.** It appends your new text to that row's Notes.
+- **A match elsewhere.** It updates that page instead of adding a duplicate. If the match is a `Done` task, it asks whether to reopen it.
+- **Several matches.** It lists them and asks which one you mean.
+
+To capture and file in one step, say both: `/gtd-capture book flights for the conference, it's a next action for @computer`.
+
+## Process the inbox
+
+```text
+/gtd-capture process the inbox
+```
+
+The agent takes the oldest inbox item. If you already said where it goes, it files it. Otherwise it asks one question and stops for your answer.
+
+## Where an item can go
+
+| You say | Where it lands |
+| --- | --- |
+| It's one action | `Tasks`, Status `Next`, with the due date, project, and context you gave |
+| I'm waiting on Sam for it | `Tasks`, Status `Waiting`, with Waiting on, a follow-up Due date, and today's Asked date |
+| Someday | `Tasks` or `Projects`, Status `Someday`, with the revisit trigger you gave |
+| It's a project | A new `Active` project with its Outcome. The inbox page becomes its first `Next` task when there is one |
+| Just keep this | `Reference`, with Notes copied into Key info |
+| Already done | `Tasks`, Status `Done` |
+| Delete it | Deleted, after you confirm |
+
+The agent sets a context only when you name one that already exists in `Tasks`. To add a new context, ask for it directly.
+
+## The reply
+
+The item, the database it landed in, and the status it set. When the agent updated an existing page instead of creating one, it says so.
