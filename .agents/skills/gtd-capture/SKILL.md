@@ -1,9 +1,11 @@
 ---
 name: gtd-capture
-description: Capture and file items in the Notion GTD workspace. Search before adding, update a match instead of duplicating it, and process one inbox item at a time.
+description: Capture and file items in the connected Notion or Linear GTD workspace. Search before adding, update a match instead of duplicating it, and process one inbox item at a time.
 ---
 
 # GTD capture
+
+First follow [backend discovery](../gtd-setup/references/backend.md#capture-and-review). For Linear, read and follow [the private document workflow](../gtd-setup/references/linear.md#filing), including its duplicate checks and write verification. Use its promotion rules only when the user asks to publish a team issue. The remaining database instructions apply to Notion only.
 
 File one item into the workspace in [../gtd-setup/references/workspace.md](../gtd-setup/references/workspace.md). Find the databases by title. When the `GTD` page or a database is missing, stop and point the user at [**gtd-setup**](../gtd-setup/SKILL.md). Do not create the page or a database from this skill.
 

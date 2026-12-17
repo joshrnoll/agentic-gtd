@@ -1,6 +1,6 @@
 # gtd-weekly-review
 
-Walks you through the GTD weekly review, one item and one question at a time. The checklist lives in the skill, so nothing extra is created in Notion.
+Walks you through the GTD weekly review, one item and one question at a time. The checklist lives in the skill, so it does not create any extra records in Notion or Linear. For [the Linear backend](linear.md), review the same lists as sections in your private document.
 
 ```text
 /gtd-weekly-review
@@ -22,7 +22,7 @@ The agent processes `Inbox Items` until it is empty, oldest first, using the sam
 
 ## Get creative
 
-The agent looks in Notion for your goals and areas of focus, wherever you keep them. If it can't find them, it asks once where they live. New ideas go into `Inbox Items`.
+The agent looks for your goals and areas of focus in the chosen backend or a source you name. If it can't find them, it asks once where they live. New ideas go into `Inbox Items`.
 
 ## Monthly lint
 

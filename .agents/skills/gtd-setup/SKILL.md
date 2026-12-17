@@ -1,12 +1,14 @@
 ---
 name: gtd-setup
-description: Create or reconcile a private Notion page for Getting Things Done, with Inbox, Tasks, Projects, and Reference. Use when setting up GTD or repairing those databases.
+description: Create or reconcile a private Getting Things Done workspace in Notion or Linear, with inbox, tasks, projects, and reference.
 disable-model-invocation: true
 ---
 
 # GTD setup
 
-Create the workspace in [references/workspace.md](references/workspace.md), or bring an existing one in line with that file. Find every database by its title. Store no page id or data source id in this repository.
+Choose a backend with the user, then set up or reconcile only that backend. Follow [backend selection](references/backend.md#setup). For Linear, use [the private document setup](references/linear.md#setup) and stop after its verification. The rest of this skill applies to Notion only.
+
+For Notion, create the workspace in [references/workspace.md](references/workspace.md), or bring an existing one in line with that file. Find every database by its title. Store no page id or data source id in this repository.
 
 [**gtd-capture**](../gtd-capture/SKILL.md) files items. [**gtd-weekly-review**](../gtd-weekly-review/SKILL.md) walks the weekly checklist. Neither one creates the workspace.
 

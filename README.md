@@ -1,17 +1,17 @@
 # Agentic GTD
 
-Skills that let a coding agent run [Getting Things Done](https://gettingthingsdone.com/) in your Notion workspace. The agent builds the workspace, files what you capture, and walks you through the weekly review. Notion holds your data. The skills hold the rules.
+Skills that let a coding agent run [Getting Things Done](https://gettingthingsdone.com/) in Notion or Linear. The agent builds a private workspace, files what you capture, and walks you through the weekly review. Your chosen backend holds your data. The skills hold the rules.
 
 | Skill | What it does |
 | --- | --- |
-| `gtd-setup` | Creates a private `GTD` page with an inbox and `Tasks`, `Projects`, and `Reference` databases, or repairs an existing one. |
+| `gtd-setup` | Sets up a private GTD workspace in Notion or a private Linear document. |
 | `gtd-capture` | Adds an item to the inbox, or files one inbox item as a task, project, waiting-for, someday item, or reference. |
 | `gtd-weekly-review` | Walks the weekly review: empty the inbox, then check next actions, projects, waiting-fors, and someday items. |
 
 ## Requirements
 
 - An agent that loads skills, such as Claude Code, Codex, Cursor, pi, or OpenCode.
-- The Notion connector (Notion MCP server) connected to that agent, with access to your workspace.
+- A connected [Notion or Linear workspace](docs/getting-started.md#before-you-start).
 
 ## Install
 
@@ -27,7 +27,7 @@ For Cursor, import this repository as a team marketplace, or copy it into `~/.cu
 
 ## Quick start
 
-1. Run `/gtd-setup`. Name your contexts when it asks, such as `@computer`, `@phone`, and `@errands`.
+1. Run `/gtd-setup` and choose Notion or Linear. In Notion, name any contexts you want, such as `@computer` or `@phone`.
 2. Capture something: `/gtd-capture call the dentist about the bill`.
 3. File it: `/gtd-capture process the inbox`.
 4. Once a week, run `/gtd-weekly-review`.
@@ -36,7 +36,8 @@ For Cursor, import this repository as a team marketplace, or copy it into `~/.cu
 
 ## Docs
 
-- [Getting started](docs/getting-started.md): install, connect Notion, and file your first item.
+- [Getting started](docs/getting-started.md): install, choose a backend, and file your first item.
+- [The Linear workspace](docs/linear.md): private documents, connection requirements, and explicit team issue promotion.
 - [The Notion workspace](docs/workspace.md): the pages, databases, properties, and views that setup creates.
 - [gtd-setup](docs/gtd-setup.md), [gtd-capture](docs/gtd-capture.md), and [gtd-weekly-review](docs/gtd-weekly-review.md): what each skill does and what to say to it.
 
