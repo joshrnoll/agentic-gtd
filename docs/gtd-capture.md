@@ -1,6 +1,8 @@
 # gtd-capture
 
-Captures new items into the inbox, and files inbox items one at a time. It needs the workspace from [gtd-setup](gtd-setup.md). When a page or database is missing, it stops and tells you to run setup.
+Captures new items into the inbox, and files inbox items one at a time. It needs the workspace from [gtd-setup](gtd-setup.md). The skill discovers which connected backend contains your setup. If none does, it points you to setup; if both do, it asks which one to use. A connector failure does not switch you to the other backend.
+
+The examples below use Notion names. With [the Linear backend](linear.md), every capture and filing action stays in your private document unless you explicitly ask to promote an item and approve the proposed team issue.
 
 ## Capture
 
