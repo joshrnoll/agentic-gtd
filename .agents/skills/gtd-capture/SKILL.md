@@ -5,7 +5,7 @@ description: Capture and file items in the connected Notion or Linear GTD worksp
 
 # GTD capture
 
-First follow [backend discovery](../gtd-setup/references/backend.md#capture-and-review). For Linear, read and follow [the private document workflow](../gtd-setup/references/linear.md#filing), including its duplicate checks, write verification, and [checkbox reconciliation](../gtd-setup/references/linear.md#reconcile-checked-actions) when processing the inbox, not on capture alone. Use its promotion rules only when the user asks to publish a team issue. The remaining database instructions apply to Notion only.
+First follow [backend discovery](../gtd-setup/references/backend.md#capture-and-review). For Linear, read and follow [the private document workflow](../gtd-setup/references/linear.md#filing), including its duplicate checks, write verification, and [action](../gtd-setup/references/linear.md#reconcile-checked-actions) and [project](../gtd-setup/references/linear.md#reconcile-checked-projects) checkbox reconciliation when processing the inbox, not on capture alone. Use its promotion rules only when the user asks to publish a team issue. The remaining database instructions apply to Notion only.
 
 File one item into the workspace in [../gtd-setup/references/workspace.md](../gtd-setup/references/workspace.md). Find the databases by title. When the `GTD` page or a database is missing, stop and point the user at [**gtd-setup**](../gtd-setup/SKILL.md). Do not create the page or a database from this skill.
 
