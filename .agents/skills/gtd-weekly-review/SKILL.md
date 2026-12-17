@@ -5,7 +5,7 @@ description: Walk a weekly review of the connected Notion or Linear GTD workspac
 
 # GTD weekly review
 
-First follow [backend discovery](../gtd-setup/references/backend.md#capture-and-review). For Linear, follow [the private document review workflow](../gtd-setup/references/linear.md#weekly-review) and walk the checklist below using the document sections instead of Notion databases and formulas. File each entry with [**gtd-capture**](../gtd-capture/SKILL.md). Keep the chosen backend for the entire review.
+First follow [backend discovery](../gtd-setup/references/backend.md#capture-and-review). For Linear, follow [the private document review workflow](../gtd-setup/references/linear.md#weekly-review) and walk the checklist below using the document sections instead of Notion databases and formulas. Reconcile checked [actions](../gtd-setup/references/linear.md#reconcile-checked-actions) and [projects](../gtd-setup/references/linear.md#reconcile-checked-projects) before listing open next actions or checking which projects need one. File each entry with [**gtd-capture**](../gtd-capture/SKILL.md). Keep the chosen backend for the entire review.
 
 The checklist lives in this skill. Do not create a review database, row, or checklist document. The database instructions below apply to Notion only.
 
