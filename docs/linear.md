@@ -10,7 +10,9 @@ Use a Linear connector that can list and read the authenticated user's private d
 
 - **Capture:** writes to **Inbox**. The oldest items are processed first.
 - **File:** moves a record into **Next actions**, **Waiting for**, **Projects**, **Someday / Maybe**, **Reference**, or **Done**. A project record can be linked to more than one private next action.
-- **Review:** walks the same checklist as Notion. The agent finds active projects without a next action from the links in the document, rather than from a database rollup.
+- **Review:** walks the same checklist as Notion. The agent finds active projects without an open next action from the links in the document, rather than from a database rollup.
+
+New **Next actions** have a checkbox and the task title on the first line. Their ID, optional context, and other details sit beneath the title. Check a task to finish it. It stops counting as open right away; the next inbox processing or weekly review files it in **Done** without losing its details. Existing next actions without checkboxes still work. Other sections and Notion are unchanged.
 
 There is no local config or auto-sync between backends. If you have exactly one valid setup among the connected backends, the skills find it on their own. If both have a setup, they ask which one to use. If a connected backend cannot be checked, they stop rather than guessing where to write.
 
@@ -26,5 +28,6 @@ Use a dedicated test workspace or a disposable private document with mock data. 
 
 1. Create a private top-level test document. Confirm it appears under **My documents**, that the connector lists it under the private filter, and that readback shows no sharing or team parent.
 2. Put a mock item in Inbox and file it into Next actions using one targeted document patch. Read it back: the item appears once, next to the other private actions; the rest of the content and sharing state are unchanged.
-3. Link a mock next action to a private project. Confirm review flags an active project without an action but not the one you linked.
-4. For a private note you might promote, verify capture and review create nothing in Linear's team issue list. Review the proposed title and description without publishing. If testing a real publish operation is needed, use an approved test team and confirm the content explicitly.
+3. Open the document in Linear, verify the new action displays a checkbox, check it, and confirm the connector reads back the checked state and the same nested metadata. Process or review the document twice: the action should move into Done only once with the same ID, title, Created, and other details.
+4. Leave one mock action unchecked and another in the legacy format. Link both to mock projects. Verify they remain open and intact; a project's checked-only action does not count as open.
+5. For a private note you might promote, verify capture and review create nothing in Linear's team issue list. Review the proposed title and description without publishing. If testing a real publish operation is needed, use an approved test team and confirm the content explicitly.
