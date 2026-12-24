@@ -36,7 +36,7 @@ Generate a fresh UUID for a new record, verify it is absent across all sections,
 | Section | Records and optional fields |
 | --- | --- |
 | Inbox | Unprocessed entries. Created and optional Notes only. |
-| Next actions | Tasks. Project UUID, Due, Context, Notes, and an optional linked Issue URL after promotion. Use a context only when the user names one. |
+| Next actions | Tasks. Project UUID, Due, Context, Notes, and an optional linked Issue URL after promotion. |
 | Waiting for | Tasks. Waiting on, Asked, Due (follow-up date), Project UUID, Context, Notes, and an optional linked Issue URL. |
 | Projects | Project entries. Status `Active`, `On hold`, or `Complete`; Outcome, Parked, Revisit trigger, Notes, and an optional link. Projects can have multiple next actions, each pointing to the project by UUID. |
 | Someday / Maybe | Tasks or projects; set Kind `Task` or `Project` to distinguish them here. Preserve useful prior fields and optional Revisit trigger. Do not count them as commitments. |
@@ -55,6 +55,8 @@ Read back after each mutation. Verify privacy, unchanged neighboring records, an
 
 Process one inbox record at a time in Created order. If the destination is unclear, ask one question and wait.
 
+Before creating or moving any task into Next actions, use the fresh document read to collect the distinct Context values on existing task records. Use a new value only when the user explicitly asks to add it. Leave Context empty only when the user asks for no context or there are no Context options. Otherwise use the option the user named if it exists, or pick the best fit for the action from the values you read. Never ask which context to use.
+
 - **Next, Waiting, Someday, Reference, or Done:** move the record to that section, keep its ID, and retain its notes. For Waiting, set Asked to today when the user gives a waiting-for; only set Due if they name the follow-up date. Use Done only when the user says it is done.
 - **Project:** if an action is known, put the inbox record in Next actions as that action (retain its original notes) and add an Active project with a new UUID and Outcome. Link the action via its Project field. If only the outcome is known, move the inbox record into Projects as the Active project. Do not make up a next action.
 - **Delete:** remove only the exact record the user named for deletion or later confirmed. Never delete the document as part of a review.
@@ -63,6 +65,8 @@ Process one inbox record at a time in Created order. If the destination is uncle
 ## Weekly review
 
 Read the same chosen document at the start and after updates. Review Inbox by creation date, Next actions, then Active projects without any Next action referring to their UUID, Waiting for (overdue and undated called out), all Active projects, and Someday / Maybe. Use the local date. Change only items the user has made a decision about. Record a new Asked date after the user says they followed up and set a new Due date only if they specify one. For private goals, look only at their supplied/private authorized sources and do not create a separate tracking document. The optional monthly lint checks Reference and Notes without editing until asked.
+
+Apply the Context rule in Filing to every task added or moved into Next actions during review.
 
 ## Promote to a team issue
 

@@ -12,6 +12,8 @@ Use a Linear connector that can list and read the authenticated user's private d
 - **File:** moves a record into **Next actions**, **Waiting for**, **Projects**, **Someday / Maybe**, **Reference**, or **Done**. A project record can be linked to more than one private next action.
 - **Review:** walks the same checklist as Notion. The agent finds active projects without a next action from the links in the document, rather than from a database rollup.
 
+When filing a next action, the agent reads existing task Context values in the private document and uses the one you name if it exists, or picks the best fit. Context stays empty only if you ask for no context or no values exist. To introduce a new value, ask for it directly.
+
 There is no local config or auto-sync between backends. If you have exactly one valid setup among the connected backends, the skills find it on their own. If both have a setup, they ask which one to use. If a connected backend cannot be checked, they stop rather than guessing where to write.
 
 ## Promote an item to a team issue

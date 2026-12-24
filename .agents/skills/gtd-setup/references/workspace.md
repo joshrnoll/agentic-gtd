@@ -79,6 +79,8 @@ Status colors: Next blue, Waiting yellow, Someday gray, Done green.
 
 Context has no starter options and no color list in this file. On create, ask once for the option names. Create those options, using gray unless the user names a color. When they give no list, create the select with no options. When the API rejects an empty select, leave Context off and add it later with the first option they name. Do not invent an option. On reconcile, do not add or remove Context options. Report the options that are already there.
 
+When filing a task as `Next`, follow the Context rules in [**gtd-capture**](../../gtd-capture/SKILL.md).
+
 The SQL lines below are column definitions. Put a new column in `CREATE TABLE`, or add it with `ADD COLUMN` when the database already exists.
 
 Create `Tasks` without `Project`, then add the relation after `Projects` exists:

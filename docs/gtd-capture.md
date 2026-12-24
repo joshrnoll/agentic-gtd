@@ -33,7 +33,7 @@ The agent takes the oldest inbox item. If you already said where it goes, it fil
 
 | You say | Where it lands |
 | --- | --- |
-| It's one action | `Tasks`, Status `Next`, with the due date, project, and context you gave |
+| It's one action | `Tasks`, Status `Next`, with the due date and project you gave and the best-fitting Context |
 | I'm waiting on Sam for it | `Tasks`, Status `Waiting`, with Waiting on, a follow-up Due date, and today's Asked date |
 | Someday | `Tasks` or `Projects`, Status `Someday`, with the revisit trigger you gave |
 | It's a project | A new `Active` project with its Outcome. The inbox page becomes its first `Next` task when there is one |
@@ -41,7 +41,7 @@ The agent takes the oldest inbox item. If you already said where it goes, it fil
 | Already done | `Tasks`, Status `Done` |
 | Delete it | Deleted, after you confirm |
 
-The agent sets a context only when you name one that already exists in `Tasks`. To add a new context, ask for it directly.
+The agent fetches the existing Context options before filing a next action. It uses the option you name if it exists, or picks the best fit for the action without asking. Context stays empty only if you ask for no context or there are no options. To add a new context, ask for it directly.
 
 ## The reply
 
