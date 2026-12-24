@@ -41,13 +41,19 @@ When the user also asked to file that item now, process the new row in the same 
 
 Read the page, including Notes and the body. Decide from what the user already said.
 
-Ask one question when the destination is unclear, then stop. Do not ask a second question about context, category, or wording. Fetch Tasks and read the Context options that exist there. When the user names one of those, set it. Leave Context empty when they did not name one, or when the name is not already an option. Add a new option only when the user asks for one.
+Ask one question when the destination is unclear, then stop. Do not ask a second question about category or wording.
+
+### Context for next actions
+
+Before creating or moving any task into `Next`, fetch Tasks and read its Context options. Add a new option only when the user explicitly asks to add it, then fetch Tasks again. Leave Context empty only when the user asks for no context or Tasks has no options. Otherwise use the option the user named if it exists, or pick the best fit for the action from the fetched options, such as `@computer` for online account setup, `@calls` for a phone call, or `@errands` for a store run. Never ask which context to use.
+
+### Destinations
 
 When the destination is clear:
 
 - **Trash.** Delete the page only when the user already said to delete it. When you inferred trash, ask and stop. After a yes, delete that page, passing `user_confirmed` true only after that confirmation.
 - **Reference.** Copy Notes into Key info, and into the page body, then move the page into Reference. Set Link and Category only from what the user gave.
-- **One next action.** Move the page into Tasks with Status `Next`. Set Due date and Project from what the user gave. Set Context only when it is one of the options fetched from Tasks.
+- **One next action.** Move the page into Tasks with Status `Next`. Set Due date and Project from what the user gave, and apply the Context rule above.
 - **Waiting.** Move the page into Tasks with Status `Waiting`. Set Waiting on, set Due date to the follow-up date, and set Asked date to the user's local date.
 - **Someday.** Move the page into Tasks with Status `Someday`, or into Projects with Status `Someday` when it is an outcome rather than a single action. Set Revisit trigger and Parked date when the user gave them.
 - **Project.** The inbox page becomes the Task when there is a concrete next action, and you create the Project (Status `Active`, Outcome filled) and link them. When the item is only an outcome, the inbox page becomes the Project. Ask which of those it is when you cannot tell. A project that is Active and has no Next task stays flagged by `Needs next action`.

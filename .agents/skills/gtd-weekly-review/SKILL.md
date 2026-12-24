@@ -17,6 +17,8 @@ Use the user's local date as today. Say which date you used. For Notion, fetch e
 
 Change a page when the user has said what to do with that page. Ask one question per item, then file it or leave it, then go to the next item.
 
+Apply the Context rules in [gtd-capture](../gtd-capture/SKILL.md#context-for-next-actions) for Notion or [the private document workflow](../gtd-setup/references/linear.md#filing) for Linear whenever you file a task as a next action. This includes adding actions to projects, reopening tasks, and promoting Someday items.
+
 ## Get clear
 
 Process Inbox Items until it is empty, oldest Created first.
